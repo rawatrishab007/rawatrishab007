@@ -4,7 +4,7 @@
   <img src="https://komarev.com/ghpvc/?user=rawatrishab007&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-I'm a **First-Year Engineering Student** at Vedam School of Technology and an aspiring **GSoC 2027** contributor. I love building web applications, exploring **Cloud/DevOps**, and solving complex problems using **Java, Python, and Go**.
+I'm a **Second-Year Engineering Student** at Vedam School of Technology . I love building web applications, exploring **Cloud/DevOps**, and solving complex problems using **Java, Python, and Go**.
 
 ---
 
